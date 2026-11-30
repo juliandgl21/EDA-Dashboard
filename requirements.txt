@@ -1,0 +1,7 @@
+Librerías necesarias para ejecutar la app:
+* streamlit.
+* pandas.
+* matplotlib.
+* Seaborn.
+* numpy.
+* from scipy import stats.
