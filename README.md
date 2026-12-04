@@ -26,6 +26,7 @@ https://programaciont4.streamlit.app/
 - Para el tipo de estación Fija se observa un incremento leve hasta el año 2016 alcanzando el máximo valor y desde allí disminuye gradualmente, para el caso de la estación Indicativa no se observa una tendencia clara debido a que se observan diferentes regiones donde el promedio fluctua aumentando y/o disminuyendo con respecto al valor anterior, se resalta una caída considerable en el año 2017 y desde el año 2021 en adelante una disminución gradual.
 - Los resultados muestran diferencias entre los promedios registrados por las estaciones fijas y las estaciones indicativas. Para PM10 se observaron valores promedio distintos entre ambos grupos y la validación estadística indica que esta diferencia difícilmente se explica únicamente por el azar. El análisis identifica una diferencia observada, sin atribuir una causa específica a dicha variación.
 - Antes del análisis fueron eliminados 13.938 registros duplicados y se normalizaron los nombres de los departamentos para garantizar una representación consistente de la información territorial y evitar sesgos en las métricas y visualizaciones.
+- El análisis territorial muestra diferencias entre departamentos, evidenciando que el comportamiento de la calidad del aire no es homogéneo en todo el país. Algunos departamentos registran promedios superiores al resto, por lo que podrían requerir un seguimiento ambiental prioritario.
 
 # Instrucciones de instalación y ejecución local
 - Clonar el repositorio: git clone https://github.com/juliandgl21/eda-dashboard.git
